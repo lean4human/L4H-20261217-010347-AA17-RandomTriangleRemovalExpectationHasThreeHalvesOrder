@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010347-AA17-RandomTriangleRemovalExpectationHasThreeHalvesOrder",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c4a585a80baefae17736a54e93e4b333cdcaa6410140f37c2ca15392c1ec6632",
+      "source": {
+        "revision": "5d9baccb5243b47fb6ab001ad1ffeab370cb4eb4",
+        "path": "README.md",
+        "sha256": "c04c01dd828e11a288c95cdc8286ba9db746ab949fbe84479e8e6d4eec89a142",
+        "authors": [
+          "Béla Bollobás",
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems 1155, problem statement, first quantitative question, the displayed estimate immediately after “then is it true that”.",
+        "prior_credit": "Bohman, Frieze and Lubetzky, Random triangle removal (2015), Theorem 1, proved the three-halves exponent up to a term tending to zero, with probability tending to one. The theorem gives bounds with arbitrarily small fixed losses in the exponent."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is $\\mathbb{E}[f(n)]\\asymp n^{3/2}$? In other words, do there exist constants $c,C>0$ and an integer $N\\ge 0$ such that for every integer $n\\ge N$,\n\n$$c\\,n^{3/2}\\le \\mathbb{E}[f(n)]\\le C\\,n^{3/2}\\,?$$",
+          "title": "Expected Order of the Remaining Edge Count in Random Triangle Removal",
+          "value": "A proof would bound the mean residual edge count above and below by fixed positive multiples of the same scale for all sufficiently large graphs."
+        },
+        "zh": {
+          "statement": "$\\mathbb{E}[f(n)]$ 是否与 $n^{3/2}$ 同阶？也就是说，是否存在常数 $c,C>0$ 和整数 $N\\ge 0$，使得每个整数 $n\\ge N$ 都满足\n\n$$c\\,n^{3/2}\\le \\mathbb{E}[f(n)]\\le C\\,n^{3/2}\\,?$$",
+          "title": "随机删三角形后剩余边数的期望量级",
+          "value": "若成立，就能用该尺度的两个固定正倍数，为所有充分大的初始完全图的剩余边数期望给出上下界。"
+        }
+      }
+    }
+  }
 }
